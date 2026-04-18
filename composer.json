@@ -8,7 +8,7 @@
         }
     ],
     "require": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^8.4 || ^12.0"
     },
     "autoload": {
         "psr-4": {
